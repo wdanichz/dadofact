@@ -14,7 +14,10 @@ Abre `index.html` en un navegador moderno. No requiere instalación ni dependenc
 - `js/main.js`: navegación, catálogo, carrito, cálculo de importes, modales y formularios.
 - `js/chatbot.js`: interfaz conversacional e historial local.
 - `js/assistant-service.js`: respuestas simuladas de Dadi.
-- `assets/`: recursos gráficos heredados del prototipo base; la interfaz DaDo Fact utiliza principalmente elementos CSS.
+- `assets/images/dadofact-symbol.png`: símbolo oficial de DaDo Fact, usado en la cabecera, el pie y la vista POS.
+- `assets/images/dadofact-logo.png`: versión completa del logo extraída del archivo de referencia.
+- `assets/images/favicon.png`: icono del navegador.
+- `assets/`: recursos gráficos complementarios del prototipo.
 
 ## Funcionalidades de demostración
 
@@ -35,3 +38,13 @@ Antes de producción se requiere definir arquitectura backend, modelo de datos, 
 ## Publicación
 
 Puede desplegarse como sitio estático en Vercel, Netlify o GitHub Pages. Para funciones transaccionales se debe incorporar un backend y configurar variables secretas fuera del frontend.
+
+## Identidad visual DaDo Fact
+
+La interfaz incorpora el logo compartido y su paleta de marca:
+- Azul oscuro: `#111827`
+- Azul eléctrico: `#2861D8`
+- Turquesa: `#12B7C8`
+- Fondos claros: blanco y gris azulado suave.
+
+El símbolo de marca se presenta en la navegación, el pie de página y la cabecera de la terminal POS.
